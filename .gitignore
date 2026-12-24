@@ -1,0 +1,27 @@
+# Cadangan otomatis dan berkas sementara Blender
+*.blend[0-9]*
+*.blend@
+*.blend~
+*.blend.bak
+*.autosave
+*.tmp
+*.lock
+
+# Cache simulasi, hasil render dan ekspor lokal
+[Bb]lendcache_*/
+[Cc]ache/
+__pycache__/
+[Rr]ender/
+[Rr]enders/
+[Oo]utput/
+[Oo]utputs/
+/local/
+*.exr
+*.mp4
+*.mov
+
+# Sistem operasi
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini

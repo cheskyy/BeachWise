@@ -1,0 +1,7 @@
+* text=auto
+*.blend binary
+*.fbx binary
+*.glb binary
+*.hdr binary
+*.png binary
+*.jpg binary
